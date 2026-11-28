@@ -1,0 +1,56 @@
+{
+    "history": [
+        {
+            "epoch": 1,
+            "train_loss": 0.19028862124884593,
+            "val_loss": 0.1826797030306724
+        },
+        {
+            "epoch": 2,
+            "train_loss": 0.1818304203598265,
+            "val_loss": 0.17541570932142378
+        },
+        {
+            "epoch": 3,
+            "train_loss": 0.1777287101130503,
+            "val_loss": 0.1731071129370024
+        },
+        {
+            "epoch": 4,
+            "train_loss": 0.17425169576414984,
+            "val_loss": 0.1883248598644818
+        },
+        {
+            "epoch": 5,
+            "train_loss": 0.17304946362767704,
+            "val_loss": 0.18056075849556716
+        },
+        {
+            "epoch": 6,
+            "train_loss": 0.1715656150614873,
+            "val_loss": 0.1734457320698167
+        },
+        {
+            "epoch": 7,
+            "train_loss": 0.17014545106414647,
+            "val_loss": 0.1714006749487768
+        },
+        {
+            "epoch": 8,
+            "train_loss": 0.16885580479613355,
+            "val_loss": 0.1879440490732596
+        },
+        {
+            "epoch": 9,
+            "train_loss": 0.1680435881577578,
+            "val_loss": 0.17058207040193782
+        },
+        {
+            "epoch": 10,
+            "train_loss": 0.16914325101352998,
+            "val_loss": 0.17363321770158574
+        }
+    ],
+    "best_val_loss": 0.17058207040193782,
+    "checkpoint_path": "experiments\\results\\NHI\\frozen\\bce\\best_model.pth"
+}

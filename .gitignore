@@ -1,0 +1,44 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model checkpoints and weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Dataset directories
+datasets/
+data/raw/
+data/processed/
+data/images/
+
+# Medical imaging files
+*.dcm
+*.dicom
+*.nii
+*.nii.gz
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Individual prediction exports (may contain patient-level information)
+experiments/predictions/*.json

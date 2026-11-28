@@ -1,0 +1,16 @@
+{
+    "history": [
+        {
+            "epoch": 1,
+            "train_loss": 0.9191046953201294,
+            "val_loss": 1.0741634607315063
+        },
+        {
+            "epoch": 2,
+            "train_loss": 1.2131662368774414,
+            "val_loss": 1.0742918372154235
+        }
+    ],
+    "best_val_loss": 1.0741634607315063,
+    "checkpoint_path": "experiments\\results\\MIMIC\\best_model.pth"
+}

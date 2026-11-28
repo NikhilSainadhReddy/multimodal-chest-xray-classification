@@ -1,0 +1,56 @@
+{
+    "history": [
+        {
+            "epoch": 1,
+            "train_loss": 0.2579845547303169,
+            "val_loss": 0.24679105933918233
+        },
+        {
+            "epoch": 2,
+            "train_loss": 0.236333519976287,
+            "val_loss": 0.24328804480419589
+        },
+        {
+            "epoch": 3,
+            "train_loss": 0.21932221358492426,
+            "val_loss": 0.23949808272543055
+        },
+        {
+            "epoch": 4,
+            "train_loss": 0.19789313109935386,
+            "val_loss": 0.26110640509102845
+        },
+        {
+            "epoch": 5,
+            "train_loss": 0.16854679214790447,
+            "val_loss": 0.2771379873779838
+        },
+        {
+            "epoch": 6,
+            "train_loss": 0.13917414106310144,
+            "val_loss": 0.337734452312384
+        },
+        {
+            "epoch": 7,
+            "train_loss": 0.11839631542724162,
+            "val_loss": 0.34017865516351053
+        },
+        {
+            "epoch": 8,
+            "train_loss": 0.10261424909185356,
+            "val_loss": 0.4071643669832323
+        },
+        {
+            "epoch": 9,
+            "train_loss": 0.09561889304889816,
+            "val_loss": 0.39198497809432664
+        },
+        {
+            "epoch": 10,
+            "train_loss": 0.08594511353405136,
+            "val_loss": 0.45758472691887064
+        }
+    ],
+    "best_val_loss": 0.23949808272543055,
+    "checkpoint_path": "experiments\\results\\MIMIC\\partial\\bce\\best_model.pth"
+}

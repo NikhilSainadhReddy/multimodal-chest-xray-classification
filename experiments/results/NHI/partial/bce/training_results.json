@@ -1,0 +1,56 @@
+{
+    "history": [
+        {
+            "epoch": 1,
+            "train_loss": 0.1868166468732045,
+            "val_loss": 0.16985646555675832
+        },
+        {
+            "epoch": 2,
+            "train_loss": 0.16877241173764823,
+            "val_loss": 0.1819677497035037
+        },
+        {
+            "epoch": 3,
+            "train_loss": 0.1526733570117556,
+            "val_loss": 0.179524532865515
+        },
+        {
+            "epoch": 4,
+            "train_loss": 0.13276407213254598,
+            "val_loss": 0.19755200077847684
+        },
+        {
+            "epoch": 5,
+            "train_loss": 0.10737096445695352,
+            "val_loss": 0.2585669524320919
+        },
+        {
+            "epoch": 6,
+            "train_loss": 0.08306690865900555,
+            "val_loss": 0.27648435142880173
+        },
+        {
+            "epoch": 7,
+            "train_loss": 0.0654154534376413,
+            "val_loss": 0.3513518260175013
+        },
+        {
+            "epoch": 8,
+            "train_loss": 0.05986262527970124,
+            "val_loss": 0.27667890807258
+        },
+        {
+            "epoch": 9,
+            "train_loss": 0.048762310411131826,
+            "val_loss": 0.2960385101328597
+        },
+        {
+            "epoch": 10,
+            "train_loss": 0.044173764511900866,
+            "val_loss": 0.3626687875196398
+        }
+    ],
+    "best_val_loss": 0.16985646555675832,
+    "checkpoint_path": "experiments\\results\\NHI\\partial\\bce\\best_model.pth"
+}

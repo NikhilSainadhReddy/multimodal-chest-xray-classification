@@ -1,0 +1,64 @@
+{
+    "dataset": "MIMIC",
+    "experiment": "partial_bce",
+    "best_epoch": 3,
+    "threshold_source": "validation",
+    "thresholds": {
+        "Atelectasis": 0.25405049324035645,
+        "Cardiomegaly": 0.21456624567508698,
+        "Pneumonia": 0.11541908234357834,
+        "No Finding": 0.36590903997421265
+    },
+    "test_samples": 4135,
+    "test_loss": 0.23784041647431065,
+    "test_metrics": {
+        "Atelectasis": {
+            "AUROC": 0.7950976008636247,
+            "AUPRC": 0.21301221367377268,
+            "Precision": 0.26618705035971224,
+            "Sensitivity": 0.2890625,
+            "Specificity": 0.9474091260634184,
+            "F1": 0.27715355805243447,
+            "Balanced Accuracy": 0.6182358130317092
+        },
+        "Cardiomegaly": {
+            "AUROC": 0.8633043785922653,
+            "AUPRC": 0.3842140453636469,
+            "Precision": 0.343811394891945,
+            "Sensitivity": 0.6076388888888888,
+            "Specificity": 0.9131791005978684,
+            "F1": 0.43914680050188204,
+            "Balanced Accuracy": 0.7604089947433786
+        },
+        "Pneumonia": {
+            "AUROC": 0.7030112040061851,
+            "AUPRC": 0.12979068776992275,
+            "Precision": 0.140625,
+            "Sensitivity": 0.3584070796460177,
+            "Specificity": 0.8733691481197237,
+            "F1": 0.20199501246882792,
+            "Balanced Accuracy": 0.6158881138828707
+        },
+        "No Finding": {
+            "AUROC": 0.8146557106615665,
+            "AUPRC": 0.9476013724202392,
+            "Precision": 0.865866388308977,
+            "Sensitivity": 0.9690420560747663,
+            "Specificity": 0.2770745428973277,
+            "F1": 0.9145534729878722,
+            "Balanced Accuracy": 0.623058299486047
+        },
+        "Macro Average": {
+            "AUROC": 0.7940172235309104,
+            "AUPRC": 0.41865457980689535,
+            "Precision": 0.4041224583901586,
+            "Sensitivity": 0.5560376311524182,
+            "Specificity": 0.7527579794195847,
+            "F1": 0.4582122110027541,
+            "Balanced Accuracy": 0.6543978052860013
+        },
+        "Micro Average": {
+            "F1": 0.777079561188625
+        }
+    }
+}

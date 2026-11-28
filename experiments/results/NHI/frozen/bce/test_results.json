@@ -1,0 +1,56 @@
+{
+    "dataset": "NHI",
+    "best_epoch": 9,
+    "best_validation_loss": 0.17058207040193782,
+    "test_loss": 0.1748217930073672,
+    "test_metrics": {
+        "Atelectasis": {
+            "AUROC": 0.7631066676746295,
+            "AUPRC": 0.21761758921088242,
+            "Precision": 0.0,
+            "Sensitivity": 0.0,
+            "Specificity": 1.0,
+            "F1": 0.0,
+            "Balanced Accuracy": 0.5
+        },
+        "Cardiomegaly": {
+            "AUROC": 0.7973595278926662,
+            "AUPRC": 0.10508195453864433,
+            "Precision": 0.0,
+            "Sensitivity": 0.0,
+            "Specificity": 1.0,
+            "F1": 0.0,
+            "Balanced Accuracy": 0.5
+        },
+        "Pneumonia": {
+            "AUROC": 0.6429110105580693,
+            "AUPRC": 0.014011839377060542,
+            "Precision": 0.0,
+            "Sensitivity": 0.0,
+            "Specificity": 1.0,
+            "F1": 0.0,
+            "Balanced Accuracy": 0.5
+        },
+        "No Finding": {
+            "AUROC": 0.7541597855719827,
+            "AUPRC": 0.9591610516571643,
+            "Precision": 0.8922256525399944,
+            "Sensitivity": 1.0,
+            "Specificity": 0.0,
+            "F1": 0.9430436072382083,
+            "Balanced Accuracy": 0.5
+        },
+        "Macro Average": {
+            "AUROC": 0.7393842479243369,
+            "AUPRC": 0.3239681086959379,
+            "Precision": 0.2230564131349986,
+            "Sensitivity": 0.25,
+            "Specificity": 0.75,
+            "F1": 0.2357609018095521,
+            "Balanced Accuracy": 0.5
+        },
+        "Micro Average": {
+            "F1": 0.8904761904761904
+        }
+    }
+}

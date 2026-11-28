@@ -1,0 +1,56 @@
+{
+    "history": [
+        {
+            "epoch": 1,
+            "train_loss": 0.2651036806692048,
+            "val_loss": 0.2573669974653323
+        },
+        {
+            "epoch": 2,
+            "train_loss": 0.2523105680130663,
+            "val_loss": 0.2574731811418566
+        },
+        {
+            "epoch": 3,
+            "train_loss": 0.2477134697570449,
+            "val_loss": 0.25073350063741034
+        },
+        {
+            "epoch": 4,
+            "train_loss": 0.24487710966494583,
+            "val_loss": 0.24872593464606255
+        },
+        {
+            "epoch": 5,
+            "train_loss": 0.24318011723404384,
+            "val_loss": 0.2458291274326502
+        },
+        {
+            "epoch": 6,
+            "train_loss": 0.24094315905986322,
+            "val_loss": 0.24606689944082852
+        },
+        {
+            "epoch": 7,
+            "train_loss": 0.24020160927987882,
+            "val_loss": 0.24482353802347623
+        },
+        {
+            "epoch": 8,
+            "train_loss": 0.2399650862384141,
+            "val_loss": 0.24537184743064336
+        },
+        {
+            "epoch": 9,
+            "train_loss": 0.23910976962552516,
+            "val_loss": 0.24487578008905644
+        },
+        {
+            "epoch": 10,
+            "train_loss": 0.23781452930772268,
+            "val_loss": 0.24426430638312252
+        }
+    ],
+    "best_val_loss": 0.24426430638312252,
+    "checkpoint_path": "experiments\\results\\MIMIC\\frozen\\bce\\best_model.pth"
+}
