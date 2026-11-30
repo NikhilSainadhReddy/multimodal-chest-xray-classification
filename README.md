@@ -92,6 +92,7 @@ The final classification layer produces four independent logits:
 A sigmoid activation converts these logits into independent probabilities.
 
 Validation-selected thresholds are used to obtain binary predictions for each label.
+<img width="1006" height="2268" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/77b3176b-35a3-486c-b913-4c735c1bce46" />
 
 ## 4. Datasets
 
