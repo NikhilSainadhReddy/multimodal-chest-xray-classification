@@ -156,13 +156,13 @@ The prepared datasets use binary multi-label targets.
 
 ## 6. Experimental Methodology
 
-Six baseline experiments were conducted using three fine-tuning strategies on each dataset.
+Six baseline experiments were conducted using three DenseNet121 fine-tuning strategies on each dataset.
 
-| Experiment | Image encoder                    | Loss |
-| ---------- | -------------------------------- | ---- |
-| Frozen     | Frozen DenseNet121               | BCE  |
-| Partial    | Partially fine-tuned DenseNet121 | BCE  |
-| Full       | Fully fine-tuned DenseNet121     | BCE  |
+| Experiment | Image encoder | Loss |
+|---|---|---|
+| Frozen | Frozen DenseNet121 | BCE |
+| Partial | Partially fine-tuned DenseNet121 | BCE |
+| Full | Fully fine-tuned DenseNet121 | BCE |
 
 ### 6.1 Training Configuration
 
@@ -178,7 +178,7 @@ The baseline experimental configuration includes:
 - Loss function: Binary Cross-Entropy.
 - Model selection: Lowest validation loss.
 
-The same prepared data partitions and experimental configuration were used for the corresponding fine-tuning comparisons.
+All completed baseline experiments were conducted using the same prepared data partitions and corresponding experimental configuration.
 
 ### 6.2 Fine-Tuning Strategies
 
@@ -192,21 +192,72 @@ The deeper DenseNet121 `denseblock4` and `norm5` components are trainable, while
 
 **Full fine-tuning**
 
-All DenseNet121 parameters are trainable, allowing the image encoder to adapt throughout the training process.
+All DenseNet121 parameters are trainable, allowing the image encoder to adapt throughout training.
 
-### 6.3 Evaluation Metrics
+### 6.3 Model Selection and Checkpointing
 
-The models are evaluated using:
+Model selection is based on validation loss.
 
-- Macro AUROC
-- Macro AUPRC
-- Macro F1-score
-- Balanced accuracy
-- Micro F1-score
-- Test loss
+At the end of every training epoch, the model is evaluated using the validation partition. Whenever validation loss improves, the model checkpoint is updated.
 
-Validation-selected thresholds are applied to the held-out test predictions.
+Each checkpoint stores:
 
+- Epoch number.
+- Model state dictionary.
+- Optimizer state dictionary.
+- Best validation loss.
+
+The training process completes the configured number of epochs. Early stopping is not implemented.
+
+Training history is saved as `training_history.csv`, while training metrics are saved as `training_results.json`.
+
+### 6.4 Validation Threshold Calibration
+
+After training, label-specific classification thresholds are selected using the validation partition.
+
+For each of the four labels:
+
+1. Generate predicted probabilities using sigmoid activation.
+2. Calculate the precision-recall curve.
+3. Calculate F1-score for the available thresholds.
+4. Select the threshold that maximizes validation F1.
+5. If multiple thresholds have the same F1-score, select the highest threshold.
+
+The selected thresholds and associated validation metrics are saved in:
+
+`validation_thresholds.json`
+
+Threshold selection is performed independently for each dataset.
+
+### 6.5 Held-Out Test Evaluation
+
+The selected best checkpoint is evaluated on the held-out test partition.
+
+The baseline training script performs an initial test evaluation using its default classification threshold.
+
+A separate calibrated evaluation workflow subsequently applies the thresholds selected on validation data to the test predictions.
+
+Calibrated test results are saved separately as:
+
+`calibrated_test_results.json`
+
+The test partition is not used to select classification thresholds or training checkpoints.
+
+### 6.6 Experiment Output Structure
+
+Each experiment stores its outputs in:
+
+```text
+experiments/results/{DATASET}/{FINETUNE}/{LOSS}/
+├── best_model.pth
+├── training_history.csv
+├── training_results.json
+├── test_results.json
+├── validation_thresholds.json
+└── calibrated_test_results.json
+```
+
+The available dataset identifiers are `MIMIC` and `NHI`. Fine-tuning strategies are `frozen`, `partial`, and `full`.
 ## 7. Experimental Results
 
 The following table presents the completed baseline experiments.
