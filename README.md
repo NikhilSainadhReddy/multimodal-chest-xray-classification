@@ -14,7 +14,7 @@ This research develops a multimodal neural network that combines:
 The framework is evaluated independently on two publicly available chest X-ray datasets:
 
 1. MIMIC-CXR
-2. NIH ChestX-ray14 (NHI)
+2. NHI X-ray Dataset
 
 A separate model is trained and evaluated for each dataset. The original dataset label systems are retained independently, without label harmonization.
 
