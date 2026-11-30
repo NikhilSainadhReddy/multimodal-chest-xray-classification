@@ -230,6 +230,9 @@ The full fine-tuning strategy achieved the strongest aggregate performance acros
 | Full                 |  **0.7716** |  **0.3391** | **0.3640** |            0.5742 | **0.8539** |
 
 The full fine-tuning strategy achieved the highest macro AUROC, macro AUPRC, macro F1, and micro F1 on NHI. Frozen fine-tuning achieved the highest balanced accuracy.
+<img width="1400" height="1000" alt="mermaid-diagram (2)" src="https://github.com/user-attachments/assets/6660ba8a-c0dc-4e3d-8733-fa2b164e0db6" />
+<img width="1400" height="1000" alt="mermaid-diagram (3)" src="https://github.com/user-attachments/assets/18f2611a-5113-4ef0-b599-76d6bae2d7b2" />
+M represents MIMIC-CXR and N represents NHI. Frozen, Partial, and Full indicate the DenseNet121 fine-tuning strategies. All results are from the respective held-out test partitions.
 
 ### 7.3 Results Interpretation
 
